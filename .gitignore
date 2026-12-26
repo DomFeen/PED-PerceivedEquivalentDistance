@@ -1,0 +1,7 @@
+# Environment and credential files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
