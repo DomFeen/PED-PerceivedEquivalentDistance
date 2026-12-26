@@ -1,58 +1,73 @@
-#PED — Perceived Equivalent Distance
+Perceived Equivalent Distance (PED)
 
-Overview
+An experimental model exploring how far a walking route feels compared with a standard flat walking route.
 
-PED (Perceived Equivalent Distance) is an experimental project investigating how people experience walking distances differently depending on the characteristics of their journey.
+About the Project
 
-A 2 km walk across flat, smooth pavement may feel very different from a 2 km walk up a steep, uneven mountain trail. Although the actual distance is identical, the perceived distance may not be.
+Perceived Equivalent Distance (PED) is a project investigating how features of a walking route may influence how long or difficult that route feels to a pedestrian.
 
-PED aims to estimate this difference by calculating a Perceived Equivalent Distance: how far a completed walking route feels compared with a standard, flat walking environment.
+Two routes with the same physical distance can feel very different. Hills, turns and other route characteristics may influence a person's experience of walking.
 
-Objectives
+PED aims to estimate this difference by converting a route's characteristics into an equivalent distance.
 
-The project aims to:
+For example, a route that is physically 3 km might have a PED estimate of 4 km. This suggests that the route may feel comparable to walking 4 km on a standard, relatively flat route.
 
-- Allow users to enter a starting point and destination.
-- Identify suitable walking routes using geographical mapping data.
-- Analyse route characteristics such as distance, elevation, gradient, surface and turns.
-- Incorporate relevant environmental information, including temperature, wind and precipitation.
-- Develop an evidence-based mathematical model to estimate perceived equivalent distance.
-- Present the results alongside the actual route distance and other relevant information.
+The result is an estimate, not a measurement of an individual's actual perception.
 
-Scientific Approach
+How It Works
 
-PED is based on the idea that perceived distance is influenced by more than geographical distance alone.
+The application allows users to enter a starting point and destination. It then retrieves a walking route and analyses its characteristics.
 
-Research in environmental psychology and spatial perception suggests that factors such as physical effort, route complexity and familiarity can influence how people judge distances.
+The model considers:
 
-However, these effects are not necessarily interchangeable, and existing research does not yet provide a fully validated model for estimating the perceived distance of real-world walking journeys.
+- Actual distance: The physical length of the walking route.
+- Elevation: The amount of ascent and descent along the route.
+- Gradient: The steepness of uphill and downhill sections.
+- Turns: Changes in direction along the route.
+- Intersections: Additional route complexity where applicable.
 
-PED will therefore be developed experimentally. Potential predictors will be investigated, mathematical relationships will be tested against collected data, and the model will be refined as evidence becomes available.
+These factors are incorporated into a mathematical model to produce the PED estimate.
 
-Development
+The model aims to represent an approximate population-average experience rather than predict the experience of a particular person.
 
-The project is intended to develop in stages:
+Research Background
 
-1. Route mapping: Allow users to enter locations and view walking routes.
-2. Route analysis: Retrieve geographical and environmental characteristics.
-3. PED modelling: Develop and test a mathematical model.
-4. Validation: Compare predictions against real-world participant responses.
-5. Refinement: Improve accuracy, reliability and presentation.
+The project draws on research into environmental psychology, spatial perception and pedestrian behaviour.
 
-Technology
+Relevant research includes:
 
-The planned technology includes:
+- Sadalla and Magel (1980) — The Perception of Traversed Distance. Research investigating how turns along a route influence perceived distance.
+- Proffitt et al. (2003) — Research examining the relationship between physical effort and visual distance perception.
+- Witt, Proffitt and Epstein (2004) — Research investigating how physical capabilities and effort influence visual distance judgements.
+- Brunyé et al. (2015) — Research exploring how route characteristics, including turns, influence distance estimation.
+- Molto et al. (2020) — A meta-analysis examining the relationship between action constraints and visual distance perception.
+- Ralph et al. (2020) — Research examining factors influencing perceived pedestrian distance and walking time.
+- Seo, Lee and Kim (2025) — Research investigating differences between actual and perceived walking distances on university campuses.
+- Crompton (2006) — Perceived Distance in the City. Research examining perceived distances between locations in Manchester.
 
-- OpenStreetMap — geographical and mapping data.
-- OpenRouteService — walking routes and route characteristics.
-- Open-Meteo — historical and environmental weather data.
-- Leaflet — interactive map display.
-- React and Vite — website development.
+An important distinction is that these studies do not all measure the same thing. Some investigate visual distance judgement, others examine route choice or perceived effort, and only some directly investigate estimates of traversed distance.
 
-Project Status
+Consequently, their findings cannot all be treated as direct measurements of PED.
 
-PED is currently in its early research and development stage.
+Limitations
 
-The initial objective is to build a working prototype capable of analysing walking routes. The perceived-distance model will remain experimental until sufficient data has been collected and its predictions have been evaluated.
+PED is an experimental model and has not undergone formal scientific validation.
 
-PED is a research project, not yet a scientifically validated measurement system.
+There are several important limitations:
+
+- People experience the same route differently.
+- Fitness, fatigue, footwear, carried loads and familiarity can influence walking experiences.
+- Weather and environmental conditions may also affect perception.
+- Elevation and route data depend on the accuracy of the available mapping services.
+- Existing research does not provide a single universally accepted formula for calculating perceived walking distance.
+- Some research used in developing the model measures related concepts rather than perceived equivalent distance itself.
+
+PED therefore represents an approximate estimate based on available research, not a scientifically established conversion.
+
+Project Aim
+
+The aim is to explore whether measurable characteristics of a walking route can be combined to produce a useful estimate of its perceived equivalent distance.
+
+The project is intended to demonstrate how research, mathematics, geographical data and software development can be combined to investigate a real-world question.
+
+PED is a work in progress. Its predictions should be interpreted as experimental estimates rather than established scientific measurements.
